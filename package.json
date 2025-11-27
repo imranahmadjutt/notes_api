@@ -1,0 +1,20 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "Simple Notes API using Node.js + Express, stores data in a JSON file (beginner friendly).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["node", "express", "notes", "api"],
+  "author": "Muhammad Imran",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
